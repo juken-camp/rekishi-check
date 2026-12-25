@@ -160,7 +160,7 @@ hourei: {
                 ]
             },
             kaikaku: {
-                title: "江戸幕府の政治改革",
+                title: "江戸幕府の政治と改革",
                 terms: [
                     { term: "享保の改革", description: "吉宗が行った幕府財政の立て直し政策" },
                     { term: "田沼意次の政治", description: "商業重視の政策を推進した政治" },
